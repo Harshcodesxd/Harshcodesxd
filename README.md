@@ -36,7 +36,7 @@ I'm a developer building full-stack web skills by shipping real, interactive pro
 
 - 🌐 [Portfolio](https://harshit-thakral.vercel.app/)
 - 💼 [LinkedIn](https://www.linkedin.com/in/Harshit-thakral/)
-- 𝕏  [X (Twitter)](https://x.com/harshcodesxd)
+- 𝕏   [X (Twitter)](https://x.com/harshcodesxd)
 - 💻 [GitHub Repositories](https://github.com/Harshcodesxd?tab=repositories)
 
 ---
