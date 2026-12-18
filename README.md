@@ -1,34 +1,44 @@
 # Hi, I'm Harshit 👋
 
-I'm a student learning full-stack web development and exploring AI automation. I learn by building practical, interactive projects and improving them as I go.
+I'm a developer building full-stack web skills by shipping real, interactive projects — moving step by step from core frontend & Vanilla JavaScript into React, backends, and AI automation.
 
-- 🌱 Currently learning: JavaScript, React, Node.js, and databases
-- 🤖 Exploring: AI tools, Python, and automation
-- 🎮 Interested in: web experiences, gaming, and useful tools
-- 📍 India
+- 🚀 **Just wrapped up:** Vanilla JavaScript (DOM, Async JS, APIs, OOP, `localStorage`) with 4 live projects
+- 🌱 **Up next:** React.js, Node.js, Express, MongoDB & Next.js
+- 🤖 **Exploring:** AI tools, workflows & automation
+- 📍 **India**
+
+---
 
 ## Featured Projects
 
 | Project | What it does | Links |
 | --- | --- | --- |
-| **Web Development Journey** | A collection of exercises and projects that shows what I have learned so far across HTML, CSS, JavaScript, Tailwind CSS, and Git/GitHub. | [Source](https://github.com/Harshcodesxd/Web-Development-Journey) |
-| **PS5 Controller Showcase** | A PlayStation controller product-page concept with a visual theme. Built with HTML, CSS, and JavaScript; currently a work in progress. | [Live demo](https://ps5-controller-landing-page.vercel.app/) · [Source](https://github.com/Harshcodesxd/ps5-controller-landing-page-Demo-) |
-| **NexusCo Streetwear** | A multi-page storefront concept with product listings, product details, brand information, and a contact page. | [Live demo](https://nexusco-html-css.vercel.app/) · [Source](https://github.com/Harshcodesxd/NexusCo-Streetwear) |
-| **Portfolio with Tailwind** | A portfolio site with light and dark mode support and animated UI. | [Live site](https://harshit-thakral.vercel.app/) · [Source](https://github.com/Harshcodesxd/portfolio-tailwind) |
-| **FreeBGRemover** | An AI background-removal tool that processes images in the browser, with quality and resolution options. | [Live demo](https://freebgremover.vercel.app/) · [Source](https://github.com/Harshcodesxd/bg-remover) |
+| **Web Development Journey** | My complete structured practice archive & project tracker across HTML, CSS, Tailwind, Git, and JavaScript. | [Source](https://github.com/Harshcodesxd/Web-Development-Journey) |
+| **Expense Splitter** | Shared expense ledger & settlement sheet with member guards, custom splits, INR breakdown, and real-time net balances in `localStorage`. | [Live demo](https://expense-splitter-js-4.vercel.app) · [Source](https://github.com/Harshcodesxd/expense-splitter) |
+| **Ecommerce Store** | Multi-page storefront powered by DummyJSON API with category filters, live search, INR pricing, and persistent `localStorage` Cart & Wishlist. | [Live demo](https://ecommerce-js-alpha.vercel.app/) · [Source](https://github.com/Harshcodesxd/Ecommerce-Project) |
+| **MovieHub** | Film & series search app using the OMDb API with a responsive poster grid and query-param routing to full detail pages. | [Live demo](https://movie-hub-js-2nd.vercel.app/) · [Source](https://github.com/Harshcodesxd/movie-hub) |
+| **Todo List** | Interactive task manager built with Vanilla JS, DOM manipulation, and event delegation. | [Live demo](https://todolist-javascript-1st.vercel.app/) · [Source](https://github.com/Harshcodesxd/TodoList-JavaScript-) |
+| **Portfolio (Harshit.dev)** | Personal developer portfolio & blog with dark/light mode detection and responsive Tailwind UI. | [Live site](https://harshit-thakral.vercel.app/) · [Source](https://github.com/Harshcodesxd/portfolio-tailwind) |
+| **FreeBGRemover** | Browser-based image background removal tool with quality and format options. | [Live demo](https://freebgremover.vercel.app/) · [Source](https://github.com/Harshcodesxd/bg-remover) |
+| **NexusCo Streetwear** | Multi-page streetwear storefront concept built to master HTML5, Flexbox, and CSS Grid. | [Live demo](https://nexusco-html-css.vercel.app) · [Source](https://github.com/Harshcodesxd/NexusCo-Streetwear) |
 
-## Tools & Technologies
+---
 
-**Building with:** HTML · CSS · JavaScript  
-**Learning:** React · Node.js · databases · Tailwind CSS  
-**Exploring:** Python · AI automation · Next.js
+## Tech Stack
+
+- **Building with:** HTML5 · CSS3 · Tailwind CSS · JavaScript (ES6+) · Git & GitHub
+- **Learning next:** React.js · Node.js · Express.js · MongoDB · Next.js
+- **Exploring:** Python · AI Automation · Developer Workflows
+
+---
 
 ## Find me
 
-- [LinkedIn](https://www.linkedin.com/in/Harshit-thakral/)
-- [GitHub repositories](https://github.com/Harshcodesxd?tab=repositories)
+- 🌐 [Portfolio](https://harshit-thakral.vercel.app/)
+- 💼 [LinkedIn](https://www.linkedin.com/in/Harshit-thakral/)
+- 𝕏 [X (Twitter)](https://x.com/harshcodesxd)
+- 💻 [GitHub Repositories](https://github.com/Harshcodesxd?tab=repositories)
 
-----
+---
 
-*I’m learning by building, sharing what I make, and iterating on feedback.*
-
+*Learning by building in public, shipping small projects, and iterating on feedback.*
