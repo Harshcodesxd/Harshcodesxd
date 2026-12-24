@@ -7,7 +7,7 @@ Product-focused web developer building fast, responsive interfaces, API-driven s
 - 🤖 **Exploring:** AI utilities, developer tooling, and workflow automation
 - 📍 **India**
 
----
+--- 
 
 ## Featured Products
 
