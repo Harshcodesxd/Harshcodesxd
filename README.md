@@ -36,7 +36,7 @@ Product-focused web developer building fast, responsive interfaces, API-driven s
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
 
-**Expanding into**  
+**Expanding into**         
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
 ![Express](https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white)
 ![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
@@ -45,9 +45,9 @@ Product-focused web developer building fast, responsive interfaces, API-driven s
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
 
----
+---    
 
-## Connect
+## Connect  
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-harshit--thakral.vercel.app-18181B?style=flat-square&logo=vercel&logoColor=white)](https://harshit-thakral.vercel.app/)
 [![LinkedIn](https://custom-icon-badges.demolab.com/badge/LinkedIn-Harshit_Thakral-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/Harshit-thakral/)
