@@ -1,4 +1,4 @@
-# Hi, I'm Harshit Thakral 👋
+# Hi, I'm Harshit 👋
 
 Product-focused web developer building fast, responsive interfaces, API-driven storefronts, and interactive browser tools — currently shipping in **React** while scaling into **Node.js, Next.js, and backend systems**.
 
