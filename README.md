@@ -9,9 +9,9 @@ Product-focused web developer building fast, responsive interfaces, API-driven s
 
 --- 
 
-## Featured Products
+## Featured Products 
 
-| Product | What It Does | Links |
+| Product | What It Does | Links | 
 | --- | --- | --- |
 | **Web Development Journey** | Open-source web engineering archive housing shipped JS products, React sandboxes, and UI architecture builds. | [Source](https://github.com/Harshcodesxd/Web-Development-Journey) |
 | **Expense Splitter** | Shared group ledger & settlement tool featuring member deletion guards, custom splits, INR breakdown, and real-time net balances in `localStorage`. | [Live](https://expense-splitter-js-4.vercel.app/) · [Source](https://github.com/Harshcodesxd/expense-splitter) |
@@ -35,7 +35,7 @@ Product-focused web developer building fast, responsive interfaces, API-driven s
 ![Vite](https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
-
+      
 **Expanding into**         
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
 ![Express](https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white)
@@ -47,7 +47,7 @@ Product-focused web developer building fast, responsive interfaces, API-driven s
 
 ---    
 
-## Connect  
+## Connect               
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-harshit--thakral.vercel.app-18181B?style=flat-square&logo=vercel&logoColor=white)](https://harshit-thakral.vercel.app/)
 [![LinkedIn](https://custom-icon-badges.demolab.com/badge/LinkedIn-Harshit_Thakral-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/Harshit-thakral/)
@@ -55,5 +55,5 @@ Product-focused web developer building fast, responsive interfaces, API-driven s
 [![GitHub](https://img.shields.io/badge/GitHub-Harshcodesxd-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/Harshcodesxd?tab=repositories)
 
 ---
-
+          
 *Shipping practical web products, sharpening UX details, and building toward full-stack production systems.*
